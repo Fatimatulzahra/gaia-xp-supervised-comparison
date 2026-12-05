@@ -11,7 +11,6 @@ Senior Seminar II class project, separate from the earlier unsupervised research
 - Five-fold comparisons using one fixed random forest and the same folds for all representations.
 - CV training-positive scarcity at 100%, 50%, and 25%; test folds remain fixed.
 - Five passing unit tests plus runtime fold and scaling checks.
-- Editable A5, A6, A7, and A8 reports with figures, code excerpts, evidence tables, and source notes.
 
 ## Main results
 
