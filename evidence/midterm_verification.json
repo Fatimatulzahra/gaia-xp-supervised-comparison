@@ -1,0 +1,22 @@
+{
+  "purpose": "Reproduced toy checks for revised A5; not scientific results",
+  "input_shape": [
+    120,
+    12
+  ],
+  "pca_shape": [
+    120,
+    3
+  ],
+  "variance_ratios": [
+    0.14544179600963203,
+    0.12827785985563814,
+    0.10680000728489578
+  ],
+  "all_negative_metrics": {
+    "accuracy": 0.95,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  }
+}

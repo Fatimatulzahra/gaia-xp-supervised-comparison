@@ -1,0 +1,28 @@
+{
+  "feature_basis": "41 MC-sampled flux bins, 400-800 nm; not raw XP coefficients",
+  "normalization": "Per-source L2 then training-fold StandardScaler",
+  "folds": 5,
+  "split_seed": 42,
+  "classifier": "RandomForestClassifier",
+  "trees": 200,
+  "class_weight": "balanced",
+  "threshold": 0.5,
+  "components": 10,
+  "umap_neighbors": 15,
+  "umap_min_dist": 0.1,
+  "umap_epochs": 200,
+  "umap_supervised": false,
+  "training_positive_fractions": [
+    1,
+    0.5,
+    0.25
+  ],
+  "scarcity_test_distribution": "Unchanged within each fold; this is training scarcity, not a population prevalence experiment",
+  "metrics": "Fold mean and sample SD; average precision, not trapezoidal PR-AUC",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "umap-learn": "0.6.0"
+  }
+}

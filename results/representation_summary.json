@@ -1,0 +1,22 @@
+{
+  "sources": 2003,
+  "raw_features": 110,
+  "pca_components": 10,
+  "pca_first_3_variance": 0.8074326154751583,
+  "pca_first_10_variance": 0.8961709080655599,
+  "pca_variance_ratios": [
+    0.7006775141868441,
+    0.07589380470407439,
+    0.030861296584239816,
+    0.022751694801748247,
+    0.017278831696998422,
+    0.012493798052484614,
+    0.010716400867533015,
+    0.009052365943168035,
+    0.008332442162349707,
+    0.00811275906611952
+  ],
+  "umap_dimensions": 2,
+  "random_seed": 42,
+  "purpose": "Full-sample unlabeled diagnostics only. Refit transformations within training folds for supervised evaluation."
+}

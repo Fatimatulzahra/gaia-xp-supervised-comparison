@@ -1,0 +1,115 @@
+stage1_wd_proxy fold 1 fraction 1.0 raw_sampled F1 0.949
+stage1_wd_proxy fold 1 fraction 1.0 pca F1 0.95
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage1_wd_proxy fold 1 fraction 1.0 umap F1 0.841
+stage1_wd_proxy fold 2 fraction 1.0 raw_sampled F1 0.94
+stage1_wd_proxy fold 2 fraction 1.0 pca F1 0.949
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage1_wd_proxy fold 2 fraction 1.0 umap F1 0.83
+stage1_wd_proxy fold 3 fraction 1.0 raw_sampled F1 0.961
+stage1_wd_proxy fold 3 fraction 1.0 pca F1 0.952
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage1_wd_proxy fold 3 fraction 1.0 umap F1 0.874
+stage1_wd_proxy fold 4 fraction 1.0 raw_sampled F1 0.941
+stage1_wd_proxy fold 4 fraction 1.0 pca F1 0.961
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage1_wd_proxy fold 4 fraction 1.0 umap F1 0.839
+stage1_wd_proxy fold 5 fraction 1.0 raw_sampled F1 0.911
+stage1_wd_proxy fold 5 fraction 1.0 pca F1 0.98
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage1_wd_proxy fold 5 fraction 1.0 umap F1 0.816
+stage2_cv_benchmark fold 1 fraction 1.0 raw_sampled F1 0.667
+stage2_cv_benchmark fold 1 fraction 1.0 pca F1 0.667
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage2_cv_benchmark fold 1 fraction 1.0 umap F1 0.476
+stage2_cv_benchmark fold 1 fraction 0.5 raw_sampled F1 0.421
+stage2_cv_benchmark fold 1 fraction 0.5 pca F1 0.636
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage2_cv_benchmark fold 1 fraction 0.5 umap F1 0.476
+stage2_cv_benchmark fold 1 fraction 0.25 raw_sampled F1 0.421
+stage2_cv_benchmark fold 1 fraction 0.25 pca F1 0.333
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage2_cv_benchmark fold 1 fraction 0.25 umap F1 0.235
+stage2_cv_benchmark fold 2 fraction 1.0 raw_sampled F1 0.929
+stage2_cv_benchmark fold 2 fraction 1.0 pca F1 0.846
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage2_cv_benchmark fold 2 fraction 1.0 umap F1 0.667
+stage2_cv_benchmark fold 2 fraction 0.5 raw_sampled F1 0.696
+stage2_cv_benchmark fold 2 fraction 0.5 pca F1 0.696
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage2_cv_benchmark fold 2 fraction 0.5 umap F1 0.333
+stage2_cv_benchmark fold 2 fraction 0.25 raw_sampled F1 0.5
+stage2_cv_benchmark fold 2 fraction 0.25 pca F1 0.235
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage2_cv_benchmark fold 2 fraction 0.25 umap F1 0.235
+stage2_cv_benchmark fold 3 fraction 1.0 raw_sampled F1 0.846
+stage2_cv_benchmark fold 3 fraction 1.0 pca F1 0.857
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage2_cv_benchmark fold 3 fraction 1.0 umap F1 0.8
+stage2_cv_benchmark fold 3 fraction 0.5 raw_sampled F1 0.8
+stage2_cv_benchmark fold 3 fraction 0.5 pca F1 0.75
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage2_cv_benchmark fold 3 fraction 0.5 umap F1 0.571
+stage2_cv_benchmark fold 3 fraction 0.25 raw_sampled F1 0.571
+stage2_cv_benchmark fold 3 fraction 0.25 pca F1 0.421
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage2_cv_benchmark fold 3 fraction 0.25 umap F1 0.333
+stage2_cv_benchmark fold 4 fraction 1.0 raw_sampled F1 0.727
+stage2_cv_benchmark fold 4 fraction 1.0 pca F1 0.783
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage2_cv_benchmark fold 4 fraction 1.0 umap F1 0.6
+stage2_cv_benchmark fold 4 fraction 0.5 raw_sampled F1 0.526
+stage2_cv_benchmark fold 4 fraction 0.5 pca F1 0.6
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage2_cv_benchmark fold 4 fraction 0.5 umap F1 0.444
+stage2_cv_benchmark fold 4 fraction 0.25 raw_sampled F1 0.353
+stage2_cv_benchmark fold 4 fraction 0.25 pca F1 0.444
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage2_cv_benchmark fold 4 fraction 0.25 umap F1 0.0
+stage2_cv_benchmark fold 5 fraction 1.0 raw_sampled F1 0.846
+stage2_cv_benchmark fold 5 fraction 1.0 pca F1 0.846
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage2_cv_benchmark fold 5 fraction 1.0 umap F1 0.333
+stage2_cv_benchmark fold 5 fraction 0.5 raw_sampled F1 0.783
+stage2_cv_benchmark fold 5 fraction 0.5 pca F1 0.727
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage2_cv_benchmark fold 5 fraction 0.5 umap F1 0.353
+stage2_cv_benchmark fold 5 fraction 0.25 raw_sampled F1 0.526
+stage2_cv_benchmark fold 5 fraction 0.25 pca F1 0.6
+/workspace/scratch/64c2d5e0865e/supervised/scripts/run_sampled_benchmark.py:33: FutureWarning: compatibility_layout was not set, so UMAP is using the legacy (0.5.x) nearest-neighbor, initialization and layout pipeline. In a future release the default will change to compatibility_layout=False, which uses recursive initialization and the Adam optimizer and produces different embeddings. Set compatibility_layout=True to keep the current behavior and silence this warning, or compatibility_layout=False (or optimizer='adam') to adopt the new behavior now.
+  self.mapper_.fit(X)  # Intentionally never forward y.
+stage2_cv_benchmark fold 5 fraction 0.25 umap F1 0.133
+                                                              precision              recall                  f1             roc_auc           average_precision          
+                                                                   mean       std      mean       std      mean       std      mean       std              mean       std
+task                representation positive_training_fraction                                                                                                            
+stage1_wd_proxy     pca            1.00                        0.946352  0.026117  0.972000  0.022804  0.958631  0.012748  0.990534  0.005813          0.988288  0.009584
+                    raw_sampled    1.00                        0.933306  0.021695  0.948000  0.022804  0.940469  0.018505  0.985167  0.006753          0.983452  0.008016
+                    umap           1.00                        0.824735  0.052828  0.860000  0.050990  0.839868  0.021443  0.908746  0.017476          0.890189  0.005996
+stage2_cv_benchmark pca            0.25                        1.000000  0.000000  0.262857  0.110369  0.406825  0.135792  0.953133  0.033534          0.870863  0.078443
+                                   0.50                        1.000000  0.000000  0.520000  0.071460  0.681858  0.062583  0.967838  0.034390          0.924768  0.068814
+                                   1.00                        0.945726  0.051184  0.699048  0.111239  0.799745  0.080009  0.960686  0.043078          0.915864  0.073875
+                    raw_sampled    0.25                        1.000000  0.000000  0.314286  0.073848  0.474348  0.087125  0.970600  0.018807          0.917110  0.048955
+                                   0.50                        1.000000  0.000000  0.493333  0.176017  0.645126  0.165654  0.964171  0.023647          0.928675  0.035626
+                                   1.00                        0.961111  0.054149  0.698095  0.141886  0.802964  0.104659  0.975057  0.018364          0.940952  0.037492
+                    umap           0.25                        0.800000  0.447214  0.107619  0.075413  0.187451  0.126418  0.766457  0.134191          0.592100  0.214540
+                                   0.50                        0.966667  0.074536  0.286667  0.083327  0.435668  0.096781  0.845352  0.056926          0.710325  0.075960
+                                   1.00                        0.894444  0.108298  0.435238  0.174951  0.575238  0.178759  0.866514  0.060765          0.782124  0.097433

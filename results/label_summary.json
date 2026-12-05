@@ -1,0 +1,10 @@
+{
+  "original_sources": 2003,
+  "catalogue_matches": 1998,
+  "high_probability_wd": 1967,
+  "low_probability_control": 0,
+  "intermediate_probability": 31,
+  "unmatched": 5,
+  "published_cv_with_xp": 73,
+  "notes": "Probability thresholds are project choices, not spectroscopic confirmation. Unmatched are never assigned negative labels."
+}

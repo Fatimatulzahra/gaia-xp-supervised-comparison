@@ -1,0 +1,26 @@
+{
+  "package_purpose": "Senior Seminar II editable reports and reproducible project",
+  "reports": {
+    "A5": "Revised midterm status; no backdated supervised results",
+    "A6": "Audit, catalogue matching and sampled benchmark assembly",
+    "A7": "Corrected supervised evaluation and training scarcity",
+    "A8": "Final achievements and limitations"
+  },
+  "original_matrix": [
+    2003,
+    110
+  ],
+  "sampled_benchmark": {
+    "total_sources": 572,
+    "wd_candidates": 250,
+    "low_pwd_controls": 249,
+    "catalogue_cvs": 73,
+    "features": 41,
+    "model_fits": 60,
+    "unit_tests_passed": 5
+  },
+  "scope_adjustment": "Executed supervised experiment uses sampled flux, not original XP coefficients",
+  "umap_label_handling": "Wrapper ignores y forwarded by sklearn; runtime assertion and regression test pass",
+  "slides": "Deferred at user request",
+  "github_remote": "Not configured; user publishes with their own repository URL"
+}

@@ -1,0 +1,10 @@
+{
+  "retrieved_utc": "2026-12-05T20:48:31.371183+00:00",
+  "cv_count": 73,
+  "control_count": 250,
+  "cv_catalogue": "J/MNRAS/524/4867/tablea1",
+  "wd_catalogue": "J/MNRAS/508/3877/maincat",
+  "cv_exclusions": "Tentative subtype (colon) and PREP excluded",
+  "control_selection": "First 1000 catalogue rows with Plx > 5 and Pwd < 0.1, then XP availability; randomized up to 250; convenience sample, not population representative",
+  "id_matching": "Exact EDR3/DR3 source_id; EDR3 and DR3 share source list"
+}

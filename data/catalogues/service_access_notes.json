@@ -1,0 +1,14 @@
+{
+  "raw_spectrum_access": "Unavailable during this run",
+  "observed_errors": [
+    "Astroquery direct connection: temporary failure in name resolution",
+    "ESA DataLink via urllib: HTTP 503",
+    "AIP raw coefficient TAP: HTTP 502"
+  ],
+  "successful_routes": [
+    "VizieR catalogue TSV",
+    "ESA Gaia source metadata TAP",
+    "GAVO/Heidelberg gdr3spec.spectra TAP"
+  ],
+  "fallback": "41-bin MC-sampled supplementary benchmark; original coefficient benchmark still incomplete"
+}

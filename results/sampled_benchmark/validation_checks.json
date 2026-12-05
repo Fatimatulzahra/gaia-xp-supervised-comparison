@@ -1,0 +1,24 @@
+[
+  {
+    "task": "stage1_wd_proxy",
+    "sources": 499,
+    "positive": 250,
+    "negative": 249,
+    "each_source_tested_once": true,
+    "train_test_disjoint": true,
+    "scaler_training_sample_count_verified": true,
+    "row_normalization_verified": true,
+    "umap_fit_receives_no_labels_verified": true
+  },
+  {
+    "task": "stage2_cv_benchmark",
+    "sources": 323,
+    "positive": 73,
+    "negative": 250,
+    "each_source_tested_once": true,
+    "train_test_disjoint": true,
+    "scaler_training_sample_count_verified": true,
+    "row_normalization_verified": true,
+    "umap_fit_receives_no_labels_verified": true
+  }
+]
