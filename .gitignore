@@ -8,3 +8,5 @@ data/raw/
 *.writing.docx
 .env
 provenance/prior_research/
+
+reports/
